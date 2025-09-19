@@ -1,0 +1,54 @@
+header {
+    /* ajustando os limites do header */
+    max-width: 80rem;
+    width: 100%;
+    padding: 1.25rem 2rem;
+
+    /* ajustando para cada img ficar de um lado */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    img {
+        /* ajustando o tamanho das imgs */
+        width: 2rem;
+        height: 2rem;
+
+        /* ajustando tempo de animation */
+        transition: 500ms;
+    }
+
+    /* ajustando a animação para girar a logo ao passar o mouse */
+    img[src*="logo"]:hover {
+        transform: rotate(90deg);
+    }
+
+    img[src*="shopping-bag"]:hover {
+        transform: rotate(-30deg);
+    }
+
+    /* colocando o "a" como relative para o span ficar posicionado em relação ao "a" */
+    a {
+        position: relative;
+    }
+
+    /* colocando o spam na parte de cima */
+    a span {
+        font: 500 0.75rem/1.3 'Inter', sans-serif;
+        position: absolute;
+        top: -0.5rem;
+        right: -0.5rem;
+
+        background-color: var(--snitap-sun);
+
+        width: 1.25rem;
+        height: 1.25rem;
+
+        /* colocando display flex para alinhar ao meio */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+
+    }
+}
